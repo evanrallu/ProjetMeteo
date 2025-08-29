@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Météo — Ma première app</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1 class="title">🌤️ Météo — recherche par ville</h1>
+
+    <form class="search" id="search-form">
+      <input id="city-input" type="text" placeholder="Ex : Paris, Marseille, Lyon…" autocomplete="off" />
+      <button type="submit">Rechercher</button>
+    </form>
+
+    <div id="error" class="error"></div>
+
+    <section id="card" class="card">
+      <div class="city" id="city-name">—</div>
+      <div class="temp" id="temperature">—°C</div>
+      <div class="status">
+        <span id="emoji" aria-hidden="true">⛅</span>
+        <span class="desc" id="description">—</span>
+      </div>
+
+      <div class="row">
+        <div class="metric">
+          <div class="muted">Vent</div>
+          <div><span id="wind">—</span> km/h</div>
+        </div>
+        <div class="metric">
+          <div class="muted">Humidité</div>
+          <div><span id="humidity">—</span> %</div>
+        </div>
+      </div>
+    </section>
+
+    <p class="footer">
+      Données par <a href="https://open-meteo.com" target="_blank" rel="noreferrer noopener">Open-Meteo</a> • Dernière mise à jour : <span id="updated">—</span>
+    </p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
